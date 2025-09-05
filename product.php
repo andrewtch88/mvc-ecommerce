@@ -21,7 +21,7 @@
       $name = $item->getName(); 
     }
   ?>
-  <title>OG Tech PC — <?php echo htmlspecialchars($name) ?></title>
+  <title>Computer Store Vault — <?php echo htmlspecialchars($name) ?></title>
 </head>
 <body>
 
@@ -34,7 +34,7 @@
       $description = $item->getDescription();
       $quantityInStock = $item->getQuantityInStock();
       $price = $item->getSellingPrice();
-      $displayPrice = "RM" . number_format($price, 2);
+      $displayPrice = "₹" . number_format($price, 2);
       $category = $item->getCategory();
       $category = Item::CATEGORY[$category];
 
